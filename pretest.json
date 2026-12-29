@@ -1,0 +1,90 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Q1. What is the basic structure of a rectangular microstrip patch antenna?",
+      "answers": {
+        "a": "A metallic rectangular patch on a dielectric substrate backed by a conducting ground plane",
+        "b": "Two isolated conducting rods without a substrate",
+        "c": "A hollow metallic cylinder with no dielectric",
+        "d": "A closed conducting ring without a ground plane"
+      },
+      "explanations": {
+        "a": "The rectangular patch and ground plane are on opposite faces of the dielectric substrate.",
+        "b": "This describes a dipole-like structure, not a rectangular microstrip patch.",
+        "c": "This is not the layered structure of a microstrip antenna.",
+        "d": "A ring is a different conducting geometry; this experiment uses a rectangular patch and a ground plane."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Q2. For the dominant TM10 mode, what is the approximate effective electrical length of the patch at resonance?",
+      "answers": {
+        "a": "One-quarter of the free-space wavelength",
+        "b": "Half of the guided wavelength in the effective dielectric medium",
+        "c": "Twice the guided wavelength",
+        "d": "Exactly one free-space wavelength"
+      },
+      "explanations": {
+        "a": "The fundamental patch mode is approximately a half-wave mode, and the dielectric and fringing matter.",
+        "b": "The half-wave resonance condition is approximately satisfied along the effective patch length.",
+        "c": "This is much longer than the fundamental effective electrical length.",
+        "d": "The effective permittivity changes the wavelength and the fundamental patch is approximately half a guided wavelength long."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Q3. What is the main purpose of choosing the feed position of a coax-fed rectangular patch?",
+      "answers": {
+        "a": "To specify the free-space speed of light",
+        "b": "To remove the dielectric substrate",
+        "c": "To control coupling to the dominant mode and help match the input impedance",
+        "d": "To force the directivity to equal 50 dBi"
+      },
+      "explanations": {
+        "a": "The speed of light is a physical constant, independent of feed position.",
+        "b": "The feed does not remove the dielectric substrate.",
+        "c": "The modal input resistance changes with feed position, allowing an appropriate position to be chosen for matching.",
+        "d": "Directivity characterizes the angular radiation pattern and is not set to 50 dBi by the feed position."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Q4. Which quantity represents the reflection coefficient at the input port of a one-port patch antenna?",
+      "answers": {
+        "a": "S21",
+        "b": "S12",
+        "c": "S22",
+        "d": "S11"
+      },
+      "explanations": {
+        "a": "S21 describes forward transmission in a two-port network.",
+        "b": "S12 describes reverse transmission in a two-port network.",
+        "c": "S22 describes reflection at Port 2, which is not present in the one-port model.",
+        "d": "S11 is the ratio of the reflected wave to the incident wave at the antenna input port."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Q5. In the ideal dominant TM10 cavity mode, where is the spatial electric-field magnitude largest?",
+      "answers": {
+        "a": "At the two radiating edges of the patch",
+        "b": "Only at the centre of the patch",
+        "c": "Uniformly everywhere in the patch",
+        "d": "Only inside the coaxial connector"
+      },
+      "explanations": {
+        "a": "The normalized electric-field profile has maxima at the radiating edges and a node at the centre.",
+        "b": "The centre is an electric-field node for the ideal TM10 mode.",
+        "c": "The field magnitude varies along the patch length.",
+        "d": "The simulated ideal modal field is distributed beneath the patch, not restricted to the connector."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    }
+  ]
+}
