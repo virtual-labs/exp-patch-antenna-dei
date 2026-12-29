@@ -2,38 +2,89 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "Q1. Starting with the default transferred geometry in Analysis Mode, the patch length is increased to 42 mm while other inputs remain fixed. What happens to the modal resonant frequency?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "It increases significantly.",
+        "b": "It decreases from approximately 2.4469 GHz to 2.3675 GHz in the model.",
+        "c": "It remains exactly 2.45 GHz.",
+        "d": "It becomes zero."
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "A longer patch requires a lower frequency for the approximate half-wave condition.",
+        "b": "The tested analytical case shows a lower modal resonant frequency for the longer patch.",
+        "c": "The operating or evaluation frequency remains 2.45 GHz, but the modal resonant frequency changes.",
+        "d": "The geometry still supports an allowed nonzero modal resonance."
       },
-      "correctAnswer": "a",
-      "difficulty": "beginner"
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "Q2. If a patch antenna has S11 = -10 dB, what percentage of incident power is reflected, and what is its approximate VSWR?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "1% and 1.22",
+        "b": "50% and 5.83",
+        "c": "10% and 1.92",
+        "d": "90% and 1.00"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "One percent reflected power corresponds to S11 = -20 dB, not -10 dB.",
+        "b": "Half the incident power corresponds to approximately -3 dB.",
+        "c": "The reflection magnitude is 10^(-10/20) = 0.316; its square is 0.10, and VSWR is (1+0.316)/(1-0.316) ≈ 1.92.",
+        "d": "An ideal VSWR of 1 indicates zero reflection."
       },
       "correctAnswer": "c",
-      "difficulty": "beginner"
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Q3. In Analysis Mode for the default patch geometry, the feed is moved from its initial position near 13.425 mm to 10 mm from the radiating edge. Which observation is consistent with the model at 2.45 GHz?",
+      "answers": {
+        "a": "The calculated input resistance rises to about 99.4 Ω and the match to 50 Ω worsens.",
+        "b": "The calculated input resistance becomes zero because the feed is closer to the edge.",
+        "c": "The modal resonance necessarily changes to 10 GHz.",
+        "d": "The input impedance is unchanged because feed position does not affect coupling."
+      },
+      "explanations": {
+        "a": "The feed moves farther from the central node toward a radiating edge, increasing modal resistance; the computed S11 at 2.45 GHz is approximately -9.49 dB.",
+        "b": "The modal resistance decreases toward the centre, not toward the radiating edge.",
+        "c": "Moving the feed does not change the modal resonance of this fixed ideal geometry in the model.",
+        "d": "The input resistance depends on the square of the mode profile at the feed location."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Q4. At RF phase 90° in the normalized ideal TM10 field view, where are the magnetic-field and longitudinal surface-current magnitudes largest?",
+      "answers": {
+        "a": "At both radiating edges, and patch and ground currents point in the same direction.",
+        "b": "Everywhere equally, independent of position.",
+        "c": "Only inside the connector, with no patch current.",
+        "d": "At the patch centre, with opposite longitudinal current directions on patch and ground."
+      },
+      "explanations": {
+        "a": "For the ideal mode the magnetic field and surface current have nodes at the two radiating edges, and the patch and ground currents have opposite signs.",
+        "b": "The sine-shaped spatial profile has nodes and a maximum.",
+        "c": "The field view shows ideal cavity-mode profiles, not connector fields.",
+        "d": "At the magnetic-field phase maximum, the sine-shaped profile peaks at the centre; the model displays opposite patch and ground currents."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Q5. The default 0.787 mm substrate passes the model's sampled surface-wave screen, but the 1.575 mm design with the original 1.27 mm probe is rejected. Which conclusion is scientifically appropriate?",
+      "answers": {
+        "a": "The thinner design is experimentally proven to have exactly the modelled impedance and radiation pattern.",
+        "b": "The screen restricts use of the simplified model; independent driven-antenna or measured evidence is still required for physical validation.",
+        "c": "The 3% criterion proves that all antennas with a thicker substrate cannot radiate.",
+        "d": "The rejected design should be assigned an S11 value of zero to complete the plot."
+      },
+      "explanations": {
+        "a": "The screen is computed using prescribed current profiles, not a measurement or proof of the actual driven power fraction.",
+        "b": "Passing the sampled numerical screen supports use within the computational candidate domain but does not establish physical accuracy.",
+        "c": "A rejection indicates the model's screening criteria are not satisfied; it does not imply that a real antenna cannot radiate.",
+        "d": "Unsupported input must be reported without fabricated or stale numerical outputs."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
     }
   ]
 }
